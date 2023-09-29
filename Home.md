@@ -10,6 +10,8 @@ diagrama de clases:
 
 
 ![clases mercedario recetas](https://github.com/cristhianDavidOrbes/ingenier-a-de-requisitos/assets/134344774/c95370d9-bf61-421c-9841-cee46e1a19af)
+                                                                                              .
+
 aqui tambien se visualiza la tabla de requisitos:
 
 
